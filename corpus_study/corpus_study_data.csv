@@ -1,0 +1,61 @@
+File,Group,File Description,Conversion Time (minutes)
+cs101\original\Smithje5_Q1.xlsx,Range references,Employee Payroll,14
+cs101\SEEDED\act3_23_bartholomew_1FAULTS_FAULTVERSION1.xlsx,Range references,Employee Payroll,10
+cs101\SEEDED\act3_lab23_posey_1FAULTS_FAULTVERSION3.xlsx,Range references,Employee Payroll,15
+cs101\SEEDED\ACT3_sec23_smith_1FAULTS_FAULTVERSION5.xlsx,Range references,Employee Payroll,11
+cs101\SEEDED\act3_lab23_posey_1FAULTS_FAULTVERSION4.xlsx,Range references,Employee Payroll,9
+database\original\0XLSBudgetingWGP2.xlsx,Range references,Budgeting,28
+database\original\document_de_reference#A828A.xlsx,Range references,Real Estate,24
+database\original\EbscohostByDb2002-03.xlsx,Range references,Community College Major Distribution,14
+database\original\revised%20famis%20structure.xlsx,Range references,Labor Costs,13
+database\SEEDED\IT_Schedule_Rates-1FAULTVERSION1.xlsx,Range references,Emplyee Schedule,7
+financial\original\Financial-Projections.xlsx,Range references,Financial Projects,27
+financial\original\20031017112201!Aug200#A7DEB.xlsx,Range references,District Financial Aid,25
+financial\original\sampleReport.xlsx,Range references,Balance Sheets,14
+financial\original\Q2%202003%20Financial#A7EF5.xlsx,Range references,Revenue Tracking,16
+financial\SEEDED\cvg.financials.xlsx,Range references,Financial Results,13
+forms3\original\csDept-tech-billing.xlsx,Range references,Billing,16
+forms3\original\web_br1.xls,Range references,Probability Calculations,12
+forms3\original\csDept-TravelReimbursementRequest98.xlsx,Range references,Expense Tracker,7
+forms3\original\csDept-PayrollBudget1999.xlsx,Range references,Expense Tracker,9
+forms3\original\io_a3.wb1.reichwja.xl97.xlsx,Range references,Time Tracking,10
+grades\SEEDED\AP%20Three-Year%20Stu#A8BB8_1FAULTS_FAULTVERSION1.xlsx,Range references,Grade Tracker,32
+grades\original\COG_DP2.xlsx,Range references,Counter,27
+grades\original\Final%20grades%20cmu2#A7C09.xlsx,Range references,Records,44
+grades\original\310Grades.xlsx,Range references,Calculator,4
+grades\original\ADHP%20GRADES%202003%#A8902.xlsx,Range references,GPA Records,21
+homework\original\2001_LP1.xlsx,Range references,Calculator,16
+homework\original\gradesf2001.xlsx,Range references,Grade Calculator,12
+homework\original\Lalit_TimeReport_Fall02.xlsx,Range references,Grade Calculator,10
+homework\original\ClassList_Pseud.xlsx,Range references,Grade Calculator,18
+homework\original\FinalScoreAnon.xlsx,Range references,Grade Calculator,4
+inventory\original\fn_29_09_1999_tcm7-843.xlsx,Range references,Financial Tracker,40
+inventory\original\in_emit99.xlsx,Range references,Emissions Tracker,12
+inventory\SEEDED\cf-be-%7E1_1FAULTS_FAULTVERSION2.xlsx,Range references,Expense Tracker,21
+inventory\original\ny_emit99.xlsx,Range references,Emissions Tracker,36
+inventory\original\Financials_Worksheet.xlsx,Range references,Balance Sheets,22
+modeling\original\MasterStudentWorksheet.xlsx,Range references,Course Schedules,38
+modeling\original\student_total.xlsx,Range references,Score/Rubric,30
+modeling\SEEDED\00-323r2_1FAULTS_FAULTVERSION2.xlsx,Range references,Expense Tracker,32
+modeling\original\databasefileonerev.xlsx,Range references,Records,27
+modeling\original\autoregress.xlsx,Range references,Graph Plots,30
+personal\SEEDED\LOTR Inventory_1FAULTS_FAULTVERSION2.xlsx,Range references,Card Game Inventory,7
+personal\SEEDED\LOTR Inventory_1FAULTS_FAULTVERSION5.xlsx,Range references,Card Game Inventory,6
+personal\original\LOTR Inventory.xlsx Sheet,Range references,Card Game Inventory,8
+personal\SEEDED\LOTR Inventory_1FAULTS_FAULTVERSION4.xlsx,Range references,Card Game Inventory,9
+personal\SEEDED\BTVSCCG Inventory_1FAULTS_FAULTVERSION3.xlsx,Range references,Card Game Inventory,10
+grades\original\7_gradebook_xls.xlsx,Range references,Score/Rubric,42
+personal\SEEDED\BTVSCCG Inventory_1FAULTS_FAULTVERSION2.xlsx,Range references,Card Game Inventory,12
+personal\original\BTVSCCG Inventory.xlsx,Range references,Inventory,7
+financial\SEEDED\02rise_1FAULTS_FAULTVERSION2.xlsx,Range references,Balance Sheets,28
+inventory\original\budget.xlsx,Range references,Expense Tracker,17
+cs101\SEEDED\act3_23_bartholomew_1FAULTS_FAULTVERSION5.xlsx,Single-cell references only,Employee Payroll,5
+Database\original\it_pay_matrix.xlsx,Single-cell references only,Salary,10
+financial\original\xls%5CL-1.xlsx,Single-cell references only,Assets,7
+forms3\original\web_br1.xlsx,Single-cell references only,Calculator,3
+grades\original\GRADES_show.xlsx,Single-cell references only,Grade List,5
+homework\..%5Cdownloads%5Csort#A91F7.xlsx,Single-cell references only,List,3
+inventory\original\HEP040_Parts_Ordering_List.xlsx,Single-cell references only,Inventory,12
+modeling\SEEDED\UT_Modeling_Tools_1FAULTS_FAULTVERSION1.xlsx,Single-cell references only,Financial/Inventory,14
+OWN\original\hobi.xlsx,Single-cell references only,Random,1
+personal\original\LOTR Inventory.xlsx,Single-cell references only,Inventory,5

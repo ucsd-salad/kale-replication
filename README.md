@@ -1,4 +1,4 @@
 # Replication package for "Kale: A Transformation-Safe Spreadsheet System"
-The `/data` directory contains participant data from the user study. `study_data.csv` contains the main table of timing and correctness data across all participants, and `/participant_spreadsheets` contains individual spreadsheet files produced by participants during the study.
+The `/corpus_study` directory contains data pertaining to the corpus study. `/corpus_study/corpus_study_data.csv` contains timing data for conversions of spreadsheets sampled from the EUSES corpus into Kale.
 
-The `/study_materials` directory contains tasks and supplementary materials provided to participants during the study.
+The `/user_study` directory contains data and scripts pertaining to the user study. `/user_study/data/study_data.csv` contains the main table of timing and correctness data across all participants, and `/user_study/data/participant_spreadsheets` contains individual spreadsheet files produced by participants during the study. The `/user_study/data/study_materials` directory contains tasks and supplementary materials provided to participants during the study. `/user_study/analysis.py` contains the main script for running our statistical analyses, and `/user_study/analysis_results.csv` contains the output of this script.

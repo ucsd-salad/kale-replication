@@ -1,0 +1,16 @@
+family,comparison,test,measure,sheets,sheets_n,kale,kale_n,U,p_value,bonferroni_alpha,significant,effect_size,effect_size_measure,ci_low,ci_high
+risk errors,T1 R1,Fisher exact,participants with error,7,12,0,13,,0.0016,0.00625,yes,0.58,"rate difference, Sheets - Kale",0.23,0.81
+risk errors,T2 R1 (1),Fisher exact,participants with error,10,12,11,13,,1,0.00625,no,-0.01,"rate difference, Sheets - Kale",-0.32,0.28
+risk errors,T2 R1 (2),Fisher exact,participants with error,5,10,0,13,,0.0075,0.00625,no,0.5,"rate difference, Sheets - Kale",0.15,0.76
+risk errors,T2 R2,Fisher exact,participants with error,5,9,0,12,,0.0062,0.00625,yes,0.56,"rate difference, Sheets - Kale",0.18,0.81
+risk errors,T2 R4,Fisher exact,participants with error,7,9,0,13,,0.0002,0.00625,yes,0.78,"rate difference, Sheets - Kale",0.38,0.94
+risk errors,T3 R3,Fisher exact,participants with error,3,10,2,10,,1,0.00625,no,0.1,"rate difference, Sheets - Kale",-0.26,0.44
+risk errors,T4 R5,Fisher exact,participants with error,0,11,0,11,,,0.00625,,,,,
+formula correctness,"all participants, unattempted parts scored 0",Mann-Whitney U exact,median parts correct (of 8),4,12,6,13,38.5,0.0252,0.00625,no,0.75,"Vargha-Delaney A, Kale > Sheets",,
+formula correctness,participants who attempted every part,Mann-Whitney U exact,median parts correct (of 8),4,11,6,11,22.5,0.0131,0.00625,no,0.81,"Vargha-Delaney A, Kale > Sheets",,
+risk errors per participant,"risk instances ending in an error, all 7 risks",Mann-Whitney U exact,median errors per participant,3,12,1,13,135.5,0.0006,,,0.13,"Vargha-Delaney A, Kale > Sheets",,
+task 4 correctness,T4 both formulas correct,Fisher exact,participants with both correct,11,11,7,11,,0.0902,,,0.36,"rate difference, Sheets - Kale",0.03,0.65
+task time,T1 time,Mann-Whitney U exact,median seconds,666.5,12,666,13,70,0.6885,,,0.55,"Vargha-Delaney A, Kale > Sheets",,
+task time,T2 time,Mann-Whitney U exact,median seconds,639.5,12,740,13,74,0.8517,,,0.53,"Vargha-Delaney A, Kale > Sheets",,
+task time,T3 time,Mann-Whitney U exact,median seconds,454.5,12,330,11,98,0.0492,,,0.26,"Vargha-Delaney A, Kale > Sheets",,
+task time,T4 time,Mann-Whitney U exact,median seconds,393,10,515,11,34,0.1517,,,0.69,"Vargha-Delaney A, Kale > Sheets",,
