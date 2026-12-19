@@ -94,14 +94,14 @@ def analyse(df):
 
     correct = df[FORMULA_PARTS].apply(lambda c: c.str.strip().str.upper().map(
         {"TRUE": 1.0, "FALSE": 0.0}))
+    excluded = df[FORMULA_PARTS].apply(
+        lambda c: c.str.strip().str.upper().str.startswith("EXCLUDE")).any(axis=1)
     score = correct.fillna(0).sum(axis=1)
-    attempted_all = correct.notna().all(axis=1)
-    for label, keep in [("all participants, unattempted parts scored 0", True),
-                        ("participants who attempted every part", attempted_all)]:
-        rows.append({"family": "formula correctness", "comparison": label,
-                     "test": "Mann-Whitney U exact",
-                     **rank_test(score[sheets & keep], score[kale & keep],
-                                 "median parts correct (of 8)")})
+    rows.append({"family": "formula correctness",
+                 "comparison": "timed-out parts scored 0",
+                 "test": "Mann-Whitney U exact",
+                 **rank_test(score[sheets & ~excluded], score[kale & ~excluded],
+                             "median parts correct (of 8)")})
 
     errors = df[list(RISKS)].apply(lambda c: c.str.strip().isin(ERROR)).sum(axis=1)
     rows.append({"family": "risk errors per participant",
