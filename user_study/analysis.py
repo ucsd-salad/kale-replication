@@ -98,7 +98,7 @@ def analyse(df):
         lambda c: c.str.strip().str.upper().str.startswith("EXCLUDE")).any(axis=1)
     score = correct.fillna(0).sum(axis=1)
     rows.append({"family": "formula correctness",
-                 "comparison": "timed-out parts scored 0",
+                 "comparison": "timed-out parts scored 0, excluded task left out",
                  "test": "Mann-Whitney U exact",
                  **rank_test(score[sheets & ~excluded], score[kale & ~excluded],
                              "median parts correct (of 8)")})
@@ -108,14 +108,6 @@ def analyse(df):
                  "comparison": "risk instances ending in an error, all 7 risks",
                  "test": "Mann-Whitney U exact",
                  **rank_test(errors[sheets], errors[kale], "median errors per participant")})
-
-    t4 = correct[["t4_p1_correct", "t4_p2_correct"]]
-    assessed, both = t4.notna().all(axis=1), (t4 == 1).all(axis=1)
-    s_ok, s_n = (both & sheets).sum(), (assessed & sheets).sum()
-    k_ok, k_n = (both & kale).sum(), (assessed & kale).sum()
-    rows.append({"family": "task 4 correctness", "comparison": "T4 both formulas correct",
-                 "test": "Fisher exact", "measure": "participants with both correct",
-                 **fisher_test(s_ok, s_n, k_ok, k_n)})
 
     for t in TASKS:
         secs = df[f"{t}_time"].map(seconds)  # timed-out and excluded times left out
